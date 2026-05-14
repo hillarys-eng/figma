@@ -24,6 +24,7 @@ body{
     }
 
     .titulo{
+    margin-top:40px;
       color:#eb52b8;
       font-size:22px;
       font-weight:bold;
@@ -37,77 +38,33 @@ body{
       margin-bottom:60px;
     }
 
-    .imagem-van{
-      width:140px;
-      margin:40px auto 80px;
-      display:block;
-    }
 
-    .pix{
-      margin-top:40px;
-    }
-
-    .pix-numero{
-      font-size:20px;
-      margin-top:25px;
-    }
-
-    /* SEGUNDA TELA */
-
-    .notificacao{
-      margin-top:-30px;
-      margin-bottom:60px;
-    }
-
-    .notificacao h3{
-      color:#e95dbf;
+input{
+      width:100%;
+      padding:10px;
       font-size:18px;
-      margin-bottom:10px;
-      text-decoration:underline;
+      border:2px solid #e25fb0;
+      border-radius:5px;
     }
 
-    .notificacao p{
-      font-size:13px;
-    }
-
-    .dias{
-      margin-top:40px;
-    }
-
-    .dias h2{
-      color:#e95dbf;
-      font-size:22px;
-      margin-bottom:50px;
-      text-shadow:1px 1px 0 #00000033;
-    }
-
-    .semana{
-      display:flex;
-      justify-content:space-between;
-      margin-bottom:70px;
-    }
-
-    .dia{
-      display:flex;
-      flex-direction:column;
-      align-items:center;
-      gap:10px;
+    .botao{
+      width:100%;
+      padding:10px;
       font-size:18px;
+      background:#e25fb0;
+      color:#fff;
+      border:none;
+      margin-top: 20px;
+      border-radius:5px;
+      cursor:pointer;
     }
 
-    .bolinha{
-      width:15px;
-      height:15px;
-      background:#000;
-      border-radius:50%;
+    a{
+        text-decoration:none;
+        color:#e25fb0;
+        font-weight:bold;
+        font-size:18px;
+        margin-top:20px;
+        margin-bottom:20px;
+        padding:10px;
     }
-
-    .horarios{
-      font-size:18px;
-      line-height:2;
-      margin-top:40px;
-    }
-
-
-
-   
